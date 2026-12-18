@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laminazione ciglia – Maison Lash DM</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#14110F;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;display:none!important}
+#stage>section.on{display:flex!important}
+:root{--ivory:#F6F0E6;--sand:#ECE2D2;--ink:#1F1A16;--body:#4A4038;--gold:#9A7440;--gold-dk:#7C5C2E;--gold-lt:#D9B77E;--line:#D8C8AE}
+section{padding:128px;background:var(--ivory);color:var(--ink);font-family:'Nunito Sans',Arial,sans-serif;display:flex;flex-direction:column;box-sizing:border-box}
+section.alt{background:var(--sand)}
+section.dark{background:var(--ink);color:var(--ivory)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;color:var(--ink);line-height:1.05}
+h1{font-size:120px}
+h2{font-size:72px;margin-bottom:56px}
+h3{font-size:52px;margin:0 0 20px}
+p{margin:0;font-size:34px;line-height:1.45;color:var(--body)}
+.eyebrow{font-size:24px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--gold-dk);margin-bottom:24px}
+.dark h1,.dark h2,.dark h3{color:var(--ivory)}
+.dark p{color:#D9CFC0}
+.dark .eyebrow{color:var(--gold-lt)}
+em.g{font-style:italic;color:var(--gold)}
+.dark em.g{color:var(--gold-lt)}
+.lead{font-size:46px;line-height:1.35;color:var(--ink);max-width:1400px}
+.dark .lead{color:var(--ivory)}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--gold-dk);letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin:0}
+.dark .foot{color:var(--gold-lt)}
+.row{display:flex;gap:40px;flex:1}
+.card{flex:1;background:#FBF8F2;border-top:4px solid var(--gold);padding:48px;box-sizing:border-box}
+.alt .card{background:var(--ivory)}
+.dark .card{background:#2A241F;border-top-color:var(--gold-lt)}
+.num{font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;color:var(--gold);line-height:1;margin-bottom:24px}
+.dark .num,.dark .card .num{color:var(--gold-lt)}
+.card p{font-size:32px}
+.card .num,.step .num{font-family:'Cormorant Garamond',Georgia,serif;color:var(--gold);line-height:1}
+.card .num{font-size:80px;margin-bottom:24px}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px 56px}
+.step{border-top:2px solid var(--line);padding-top:28px}
+.step .num{font-size:64px;margin-bottom:12px}
+.step h3{font-size:46px;margin-bottom:10px}
+.step p{font-size:28px}
+.list{display:flex;flex-direction:column;gap:36px;margin-top:8px}
+.item{display:flex;gap:28px;align-items:flex-start}
+.item .dot{width:16px;height:16px;border-radius:50%;background:var(--gold);flex:none;margin-top:24px}
+.dark .item .dot{background:var(--gold-lt)}
+.item p{font-size:40px}
+.dark .item p{color:var(--ivory)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.r1{animation:rise .6s ease-out both}
+.r2{animation:rise .6s ease-out .15s both}
+.r3{animation:rise .6s ease-out .3s both}
+.r4{animation:rise .6s ease-out .45s both}
+
+#stage>section.on[style*="flex-direction:row"]{flex-direction:row}
+.nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;font:600 14px 'Nunito Sans',Arial,sans-serif;color:#D9B77E;background:rgba(20,17,15,.75);padding:6px 10px;border-radius:20px;z-index:5}
+.nav button{background:none;border:1px solid #D9B77E;color:#D9B77E;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
+</style></head><body>
+<div id="stage">
+<section id="cover" class="dark" style="padding:0;flex-direction:row">
+<div style="width:1080px;height:1080px;padding:128px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center">
+<p class="eyebrow r1">Maison Lash – DM</p>
+<h1 class="r2">Laminazione <em class="g">ciglia</em></h1>
+<p class="lead r3" style="margin-top:40px;max-width:760px">Le tue ciglia naturali, più sollevate e ordinate. Senza extension.</p>
+<div class="r4" style="margin-top:72px;border-top:2px solid #9A7440;padding-top:28px;width:420px">
+<p style="font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:#D9B77E;font-weight:700">Lash artist</p>
+<p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;color:#F6F0E6;margin-top:8px">Martina D’Onofrio</p>
+</div>
+</div>
+<img src="martina.jpg" alt="Martina D’Onofrio seduta a un tavolo da giudice, in blazer nero, con la mano sotto il mento" style="width:840px;height:1080px;object-fit:cover;object-position:50% 30%">
+
+</section>
+<section id="cosa">
+<p class="eyebrow r1">Il trattamento</p>
+<h2 class="r1">Che cos’è la laminazione</h2>
+<p class="lead r2">Un trattamento cosmetico che modella <em class="g">temporaneamente</em> forma e direzione delle tue ciglia naturali: più incurvate, ordinate e visibili.</p>
+<div class="row r3" style="margin-top:72px;flex:none">
+<div class="card"><h3>Solo ciglia tue</h3><p>Non aggiunge ciglia e non sostituisce le extension: lavora su quelle che hai già.</p></div>
+<div class="card"><h3>Sguardo più aperto</h3><p>La curvatura solleva le ciglia dalla radice e le rende più evidenti.</p></div>
+<div class="card"><h3>Rispetto del pelo</h3><p>L’obiettivo è valorizzarle senza comprometterne l’integrità.</p></div>
+</div>
+
+</section>
+<section id="come" class="alt">
+<p class="eyebrow r1">Il trattamento</p>
+<h2 class="r1">Come funziona, in parole semplici</h2>
+<div class="row" style="flex:none">
+<div class="card r2"><p class="num">1</p><h3>Ammorbidisce</h3><p>Un primo prodotto rende la ciglia temporaneamente modellabile.</p></div>
+<div class="card r3"><p class="num">2</p><h3>Modella</h3><p>Le ciglia vengono stese una per una su un piccolo supporto in silicone che dà la curvatura.</p></div>
+<div class="card r4"><p class="num">3</p><h3>Fissa</h3><p>Un secondo prodotto stabilizza la nuova forma, che resta anche dopo aver tolto il supporto.</p></div>
+</div>
+<p class="r4" style="margin-top:56px;font-size:32px">Tempi e prodotti sono quelli indicati dal produttore del sistema che utilizziamo.</p>
+
+</section>
+<section id="stili">
+<p class="eyebrow r1">Il trattamento</p>
+<h2 class="r1">Classica o Korean-style?</h2>
+<div class="row" style="flex:none">
+<div class="card r2"><h3>Classica</h3><p>Un supporto scelto in base alla lunghezza delle tue ciglia e alla curvatura che desideri. Risultato morbido e naturale.</p></div>
+<div class="card r3"><h3>Korean-style</h3><p>Punta a un sollevamento molto preciso dalla radice. Alcuni protocolli lavorano prima su un supporto piatto e poi su quello finale.</p></div>
+</div>
+<p class="lead r4" style="margin-top:64px;font-size:42px">Non conta il nome: scegliamo insieme l’approccio più adatto alle <em class="g">tue</em> ciglia.</p>
+
+</section>
+<section id="adatta" class="alt">
+<p class="eyebrow r1">La seduta</p>
+<h2 class="r1">È adatta a te?</h2>
+<div class="row" style="flex:none;gap:96px">
+<div class="r2" style="flex:1">
+<h3>Fa per te se desideri</h3>
+<div class="list">
+<div class="item"><div class="dot"></div><p>valorizzare le tue ciglia naturali</p></div>
+<div class="item"><div class="dot"></div><p>una curvatura più evidente</p></div>
+<div class="item"><div class="dot"></div><p>uno sguardo più aperto, senza extension</p></div>
+</div>
+</div>
+<div class="card r3" style="flex:1">
+<h3>Prima valutiamo insieme</h3>
+<p>Lunghezza, densità e direzione di crescita delle ciglia, eventuali trattamenti precedenti e il risultato realistico per te. Ciglia molto corte, dritte o sottili possono rispondere in modo diverso.</p>
+</div>
+</div>
+
+</section>
+<section id="seduta">
+<p class="eyebrow r1">La seduta</p>
+<h2 class="r1">Come si svolge, passo per passo</h2>
+<div class="steps">
+<div class="step r2"><p class="num">01</p><h3>Consulenza</h3><p>Osserviamo le tue ciglia e verifichiamo che il trattamento sia adatto.</p></div>
+<div class="step r2"><p class="num">02</p><h3>Preparazione</h3><p>Pulizia delicata e protezione delle ciglia inferiori.</p></div>
+<div class="step r3"><p class="num">03</p><h3>Primo prodotto</h3><p>Rende le ciglia modellabili, nei tempi indicati dal produttore.</p></div>
+<div class="step r3"><p class="num">04</p><h3>Modellatura</h3><p>Le ciglia vengono separate e stese sul supporto, una per una.</p></div>
+<div class="step r4"><p class="num">05</p><h3>Fissaggio</h3><p>Un secondo prodotto stabilizza la nuova curvatura.</p></div>
+<div class="step r4"><p class="num">06</p><h3>Finitura</h3><p>Rimozione dei residui e consigli per i giorni successivi.</p></div>
+</div>
+
+</section>
+<section id="quando" class="dark">
+<p class="eyebrow r1">La tua sicurezza</p>
+<h2 class="r1">Quando preferiamo <em class="g">rimandare</em></h2>
+<div class="row" style="flex:none;gap:96px">
+<div class="list r2" style="flex:1">
+<div class="item"><div class="dot"></div><p>occhi irritati, arrossati o con un’infezione in corso</p></div>
+<div class="item"><div class="dot"></div><p>allergie note, sensibilità o problemi agli occhi</p></div>
+<div class="item"><div class="dot"></div><p>ciglia già fragili o danneggiate</p></div>
+</div>
+<div class="card r3" style="flex:1">
+<p style="font-size:40px;color:#F6F0E6">Nel dubbio ti chiederemo di sentire prima il parere di un medico. Rimandare è sempre meglio che rischiare.</p>
+</div>
+</div>
+
+</section>
+<section id="dopo" class="alt">
+<p class="eyebrow r1">Dopo il trattamento</p>
+<h2 class="r1">Come prenderti cura delle ciglia</h2>
+<div class="row" style="flex:none">
+<div class="card r2"><p class="num">1</p><h3>Non strofinare</h3><p>Evita di sfregare gli occhi, soprattutto nelle prime ore.</p></div>
+<div class="card r3"><p class="num">2</p><h3>Non tirare</h3><p>Non tirare le ciglia ed evita gesti bruschi: trattale con delicatezza.</p></div>
+<div class="card r4"><p class="num">3</p><h3>Segui le indicazioni</h3><p>Acqua, vapore, trucco e prodotti oleosi: rispetta i tempi che ti consegniamo per iscritto.</p></div>
+</div>
+<p class="r4" style="margin-top:56px;font-size:32px">Le istruzioni precise dipendono dal sistema usato: te le diamo a fine seduta.</p>
+
+</section>
+<section id="prenota" class="dark" style="justify-content:center">
+<p class="eyebrow r1">Maison Lash – DM</p>
+<h1 class="r2" style="font-size:112px">La salute delle tue ciglia <em class="g">viene prima</em> del risultato.</h1>
+<div class="r3" style="margin-top:72px;display:flex;gap:96px">
+<div><p style="font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:#D9B77E;font-weight:700">Prenota la consulenza</p><p style="font-size:36px;color:#F6F0E6;margin-top:12px">[telefono / WhatsApp]</p></div>
+<div><p style="font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:#D9B77E;font-weight:700">Instagram</p><p style="font-size:36px;color:#F6F0E6;margin-top:12px">[@profilo]</p></div>
+</div>
+
+</section>
+</div>
+<div class="nav"><button id="pv" aria-label="Slide precedente">‹</button><span id="ct"></span><button id="nx" aria-label="Slide successiva">›</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='scale('+k+') translate(-50%,-50%)';}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));document.getElementById('ct').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);});
+document.getElementById('nx').onclick=()=>go(i+1);document.getElementById('pv').onclick=()=>go(i-1);
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null;});
+go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
